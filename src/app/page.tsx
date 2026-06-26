@@ -1140,7 +1140,7 @@ export default function Home() {
     const formattedDate = currentDate.toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
     const sched = getMilestoneScheduleInfo(task.start_date, task.end_date, editProgress, editStatus, task.actual_date);
 
-    return `*LAPORAN TRACKING MILESTONE (VERSI PELAKSANA)*
+    return `*LAPORAN PEKERJAAN*
 ---------------------------------------------
 *Proyek:* ${project.project_name}
 *Tanggal Laporan:* ${formattedDate}
